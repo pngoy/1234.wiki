@@ -1,9 +1,9 @@
 <html>
 <body>
 
-<div class="text-white bg-blue mb-2">
+
 <h1>WE ARE 1234!!!</h1>
-</div>
+
 ## Project Ideas
 
 ### 1) Automatic Fan
