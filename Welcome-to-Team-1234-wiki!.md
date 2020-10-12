@@ -1,5 +1,3 @@
-# Welcome to Team 1234 wiki!
-
 <html>
 <body>
 
