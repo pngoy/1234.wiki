@@ -7,7 +7,7 @@
 
 ### 1) Automatic Fan
 <p>The Fan is temperature sensitive. It will have three different setting low, mid and high speed. The speed is control by the temperature setting which is pre set. the Speed indicator are identify by the RGB light</p>
-* Sensor : Heat sensor
+* Sensor : Heat sensor <br/>
 * Controller : Decide how hot it is, and set it to turn on the correct voltage.
 * Actuator : Turn on the fan for the predetermine setting
 
