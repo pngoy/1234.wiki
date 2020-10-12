@@ -5,30 +5,30 @@
 
 ## Project Ideas
 <ol>
-<li>### Automatic Fan</li>
+<li>Automatic Fan</li>
 <p>The Fan is temperature sensitive. It will have three different setting low, mid and high speed. The speed is control by the temperature setting which is pre set. the Speed indicator are identify by the RGB light</p>
-<ul>
-<li> Sensor : Heat sensor </li>
-<li> Controller : Decide how hot it is, and set it to turn on the correct voltage.</li>
-<li> Actuator : Turn on the fan for the predetermine setting </li>
-</ul>
+ <ul>
+  <li> Sensor : Heat sensor </li>
+  <li> Controller : Decide how hot it is, and set it to turn on the correct voltage.</li>
+  <li> Actuator : Turn on the fan for the predetermine setting </li>
+ </ul>
 
-<li>### Keypad Door Lock</li>
+<li>Keypad Door Lock</li>
 <p>The keypad door lock; will take an series of code on the keypad to lock or unlock the door</p>
-<ul>
-<li> Sensor : input series of number keypad for code</li>
-<li> Controller : input the series of code processor the code to move the actuator or not</li>
-<li> Actuator : lock and unlock the door</li>
-</ul>
+ <ul>
+  <li> Sensor : input series of number keypad for code</li>
+  <li> Controller : input the series of code processor the code to move the actuator or not</li>
+  <li> Actuator : lock and unlock the door</li>
+ </ul>
 
 
-<li>### Automatic birdfeeder</li>
+<li>Automatic birdfeeder</li>
 <p>My first paragraph.</p>
-<ul>
-<li> Sensor</li>
-<li> Controller</li>
-<li> Actuator</li>
-</ul>
+ <ul>
+  <li> Sensor</li>
+  <li> Controller</li>
+  <li> Actuator</li>
+ </ul>
 </ol>
 </body>
 </html>
