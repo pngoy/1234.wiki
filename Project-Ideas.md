@@ -24,12 +24,12 @@
  </ul>
 </p>
 
-### 3) Automatic birdfeeder
-<p>My first paragraph.
+### 3) Automatic Birdfeeder
+<p>The birdfeeder will work by detecting changes in light. When a bird approaches the feeder, the sensor will detect the motion. The processor will read the data from the light sensor.  After a significant change, the processor will enable the motor to turn on. The motor will open some sort of door to dispense food for the bird. 
  <ul>
-  <li> Sensor</li>
-  <li> Controller</li>
-  <li> Actuator</li>
+  <li> Sensor: Light sensor to detect motion.</li>
+  <li> Controller: ATMega328 will read the changes in light to enable the motor. </li>
+  <li> Actuator: Motor which will open a door to dispense food.</li>
  </ul>
 </p>
 
