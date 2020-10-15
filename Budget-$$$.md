@@ -1,1 +1,5 @@
-add note for design
+# Cost of tools
+
+# Bill of Material 
+
+# Bill of service
