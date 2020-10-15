@@ -19,3 +19,7 @@
 ## ●Design Specification 
 * OK, now put in the technical details on the design. 
 * A list of bullet points is fine here: What is the sensor? Processor? Actuator? Power? Mechanical design? Firmware? Arduino or no? Development environment?
+
+●This should only be 2-3 pages.
+●Pictures are good, when useful. Gratuitous pictures are not good.
+●Please format this nicely, spell check it, and write it in the active voice
