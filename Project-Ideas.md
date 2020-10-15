@@ -10,8 +10,8 @@
 <p>The fan is temperature sensitive. It will have three different settings: low, mid, and high speed. The speed is controlled by the heat sensor and processor. The heat sensor will detect changes in the temperature and relay this data to the processor. The processor will use this data to change the speed of the fan. The different speed levels will be identified by different colored LEDs. 
  <ul>
   <li> Sensor : Heat sensor to detect temperature.</li>
-  <li> Controller : ATMega328 will read the data from the heat sensor and set the fan speed accordingly.</li>
-  <li> Actuator : Turn on the fan for the predetermine setting _(is the fan the actuator? also the LEDs can be considered this as well right?)_ </li>
+  <li> Controller : ATMega328 will read the data from the heat sensor and set the fan speed.</li>
+  <li> Actuator : Turn on the fan for the predetermine setting _(is the fan the actuator? also the LEDs can be considered this as well right?)_</li>
  </ul>
 </p>
 
