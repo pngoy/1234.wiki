@@ -11,7 +11,7 @@
  <ul>
   <li> Sensor : Heat sensor to detect temperature.</li>
   <li> Controller : ATMega328 will read the data from the heat sensor and set the fan speed.</li>
-  <li> Actuator : Turn on the fan for the predetermine setting (is the fan the actuator? also the LEDs can be considered this as well right?)</li>
+  <li> Actuator : Turn on the fan for the predetermine setting (an actuator with variable setting to adjust the Fan speed also the LEDs is use to indicate the temperature and fan speed)</li>
  </ul>
 </p>
 
