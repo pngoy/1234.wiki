@@ -1,4 +1,4 @@
-Welcome to the 1234 wiki!
+
 <!DOCTYPE html>
 <html>
 <head>
