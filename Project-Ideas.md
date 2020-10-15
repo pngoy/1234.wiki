@@ -11,16 +11,16 @@
  <ul>
   <li> Sensor : Heat sensor to detect temperature.</li>
   <li> Controller : ATMega328 will read the data from the heat sensor and set the fan speed.</li>
-  <li> Actuator : Turn on the fan for the predetermine setting _(is the fan the actuator? also the LEDs can be considered this as well right?)_</li>
+  <li> Actuator : Turn on the fan for the predetermine setting (is the fan the actuator? also the LEDs can be considered this as well right?)</li>
  </ul>
 </p>
 
 ### 2) Keypad Door Lock
 <p>The keypad door lock; will take an series of code on the keypad to lock or unlock the door
  <ul>
-  <li> Sensor : input series of number keypad for code</li>
-  <li> Controller : input the series of code processor the code to move the actuator or not</li>
-  <li> Actuator : lock and unlock the door</li>
+  <li> Sensor : Push buttons to enter sequence of numbers.</li>
+  <li> Controller : ATMega328 will read the numbers entered and determine if it is correct or not. </li>
+  <li> Actuator : Lock that locks/unlocks based on the processor. </li>
  </ul>
 </p>
 
