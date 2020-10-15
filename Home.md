@@ -1,5 +1,6 @@
-<html>
-<body>
+</html>
+</body>
+
 # Welcome to the 1234 wiki!
 
 <div class="container">
@@ -11,5 +12,5 @@
   <div class="centered">Centered</div>
 </div>
 
-<body>
-<html>
+</body>
+</html>
