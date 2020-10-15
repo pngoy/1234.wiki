@@ -4,10 +4,17 @@
 
 # [WE ARE 1234!!!](https://github.com/pngoy/1234/wiki)
 ## Table of Content
-### 1. [Project Ideas](https://github.com/pngoy/1234/wiki/Project-Ideas)
+### 1. [Project Ideas](https://github.com/pngoy/1234/wiki/Project-Ideas-Project-Proposal)
 ### 2. [Product Design Specification](https://github.com/pngoy/1234/wiki/Product-Design-Specification-(PDS))
-### 2. [Product Design Specification](https://github.com/pngoy/1234/wiki/Product-Design-Specification-(PDS))
-### 2. [Product Design Specification](https://github.com/pngoy/1234/wiki/Product-Design-Specification-(PDS))
-### 2. [Product Design Specification](https://github.com/pngoy/1234/wiki/Product-Design-Specification-(PDS))
+### 3. [Schedule](https://github.com/pngoy/1234/wiki/Schedule)
+### 4. [Buget$$$](https://github.com/pngoy/1234/wiki/Budget-$$$)
+### 5. [Requirement-Documentations](https://github.com/pngoy/1234/wiki/Requirement-Documentations)
+### 6. [Test-Plan-and-Test-Case-Descriptions](https://github.com/pngoy/1234/wiki/Test-Plan-and-Test-Case-Descriptions)
+### 7. [Documentations Plans](https://github.com/pngoy/1234/wiki/Documentation-Plans)
+
+
+
+
+
 </body>
 </html>
