@@ -11,7 +11,7 @@
 ### 5. [Requirement-Documentations](https://github.com/pngoy/1234/wiki/Requirement-Documentations)
 ### 6. [Test-Plan-and-Test-Case-Descriptions](https://github.com/pngoy/1234/wiki/Test-Plan-and-Test-Case-Descriptions)
 ### 7. [Documentations Plans](https://github.com/pngoy/1234/wiki/Documentation-Plans)
-
+### 8. [WPRs (Weekly Progress Reports)](https://github.com/pngoy/1234/wiki/WPRs-Weekly-Progress-Reports)
 
 
 
