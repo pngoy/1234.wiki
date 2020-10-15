@@ -5,7 +5,7 @@ Welcome to the 1234 wiki!
 <title>We are 1234!!!!</title>
 </head>
 <body>
- background-color: #cccccc;
+<background-color: #cccccc>
 <h1>This is a Heading</h1>
 <p>This is a paragraph.</p>
 
