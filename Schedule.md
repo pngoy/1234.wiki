@@ -1,13 +1,16 @@
 
 <h2>Week 1</h2>
-<p>* Meeting the class and getting into groups</p>
+<p>- Meeting the class and getting into groups</p>
 
 <h2>Week 2</h2>
-<p>* 3 idea for project</p>
+<p>- 3 idea for project</p>
+<p>- Set Team meetings</p>
 
 <h2>Week 3</h2>
-<p>*Project Description Specification</p>
- 
+<p>- Project Description Specification</p>
+<p>- Need to pick one project out of the 3 ideas.</p>
+<p>- Download Schematic layout Program of Choice. </p> 
+
 <h2>Week 4</h2>
 <p>- PDS Due 10/22/20</p>
 
