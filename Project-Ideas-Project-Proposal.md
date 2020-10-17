@@ -1,5 +1,4 @@
-
-#WE ARE 1234!!!
+# WE ARE 1234!!!
 ### Prachthearat Ngoy
 ### Naiqi Yao
 ### Mai Her
