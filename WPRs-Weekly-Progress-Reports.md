@@ -8,10 +8,10 @@
 <p> We gather our group</p>
 
 <h2>Week Log 2</h2>
-<p>We came up with 3 Project Idea/Create github accounts and collaborate ideas</p>
+<p>We came up with 3 Project Idea. Create github accounts and collaborate ideas</p>
 
 <h2>Week Log 3</h2>
-<p>start layout of the documentation/Create Project Description Specification</p>
+<p>Start layout of the documentation. Create Project Description Specification</p>
  
 <h2>Week Log 4</h2>
 <h2>Week Log 5</h2>
