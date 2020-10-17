@@ -4,6 +4,7 @@
 ### Mai Her
 ### Uzias Cruz
 
+***
 
 ## Project Ideas
 
