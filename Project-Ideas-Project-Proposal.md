@@ -33,7 +33,3 @@
   <li> Actuator: Motor which will open a door to dispense food.</li>
  </ul>
 </p>
-
-
-</body>
-</html>
