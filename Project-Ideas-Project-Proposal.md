@@ -3,6 +3,11 @@
 
 
 <h1>WE ARE 1234!!!</h1>
+### Prachthearat Ngoy
+### Naiqi Yao
+### Mai Her
+### Uzias Cruz
+
 
 ## Project Ideas
 
