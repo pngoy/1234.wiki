@@ -1,9 +1,9 @@
 
 <h1>WE ARE 1234!!!</h1>
-### Prachthearat Ngoy
-### Naiqi Yao
-### Mai Her
-### Uzias Cruz
+<h3> Prachthearat Ngoy <h3>
+<h3> Naiqi Yao <h3>
+<h3> Mai Her <h3>
+<h3> Uzias Cruz <h3>
 
 
 ## Project Ideas
