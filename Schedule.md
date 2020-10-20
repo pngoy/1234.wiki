@@ -9,7 +9,7 @@
 
 <h2>Week 3</h2>
 <p>- Project Description Specification</p>
-<p>- Need to pick one project out of the 3 ideas.</p>
+<p>- Need to pick one project out of the 3 ideas. Turn in on Friday!</p>
 <p>- Download Schematic layout Program of Choice. </p> 
 <p>- Team Zoom Meeting Friday at 6:30PM</p>
 
