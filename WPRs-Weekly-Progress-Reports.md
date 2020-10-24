@@ -9,8 +9,12 @@
 <h2>Week Log 3</h2>
 * Start layout of the documentation. on wiki.
 * Create Project Description Specification
+* Ordering parts 
  
 <h2>Week Log 4</h2>
+* Download all program need.
+* 
+
 <h2>Week Log 5</h2>
 <h2>Week Log 6</h2>
 <h2>Week Log 7</h2>
