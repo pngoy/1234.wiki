@@ -1,5 +1,3 @@
-# Create a PDS for your practicum project, and upload it to your collaboration site. Suggested (that’s ashould, not a must!) sections should include:
-
 ## Executive Summary / Concept of Operations 
 * A brief summary of your device. What does it do? Why? Who uses it? How do they use it? After reading this, the reader should have an understanding of your device and the context in which it's used. (delete this later)
 
