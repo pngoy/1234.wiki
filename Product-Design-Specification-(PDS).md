@@ -35,7 +35,7 @@ High-Level Design
 
 
 
-## ● Design Specification 
+## Design Specification 
 * Processor: ATMega328p
 * Sensor: Photoresistor 
 * Actuator: Stepper motor and LEDs
