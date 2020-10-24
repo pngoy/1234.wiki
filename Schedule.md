@@ -18,13 +18,14 @@
 <p>- Team Zoom Meeting Friday at 6:30PM</p>
 
 <h2>Week 5</h2>
-<p>- Team Zoom Meeting Friday </p>
+<p>- Start on Schematic</p>
+<p>- Team Zoom Meeting Friday at  1:30PM</p>
 
 <h2>Week 6</h2>
-<p>- Team Zoom Meeting Friday </p>
+<p>- Team Zoom Meeting Friday at 1:30PM</p>
 
 <h2>Week 7</h2>
-<p>- Team Zoom Meeting Friday </p>
+<p>- Team Zoom Meeting Friday at 1:30PM</p>
 
 <h2>Week 8</h2>
 <p>- Team Zoom Meeting Friday </p>
