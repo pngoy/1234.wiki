@@ -29,8 +29,8 @@ MAY:
 * Explode
 
 ## System Architecture 
-* This is your proposed design, from a high level. 
-* Create a Level 1 block diagram: one block per major section (e.g., processor, input, output, power supply, etc) with interconnections in between them. Label all interconnections. Label all blocks. If it makes sense to put the part number in the block, go ahead.
+High-Level Design
+![block diagram](https://user-images.githubusercontent.com/72630912/97067369-97f78180-1571-11eb-8eff-148c329ef518.JPG)
 
 
 
