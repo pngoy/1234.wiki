@@ -1,9 +1,4 @@
 <h1>Weekly Progress reports (WPRs)</h1>
-<h2>Week Log 3</h2>
-
-<h2>Week Log 4</h2>
-* Download all program need.
-* 
 
 <h2>Week 1</h2>
 <p>- Meeting the class and getting into groups</p>
