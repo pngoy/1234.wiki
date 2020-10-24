@@ -30,6 +30,7 @@ MAY:
 
 ## System Architecture 
 High-Level Design
+
 ![block diagram](https://user-images.githubusercontent.com/72630912/97067369-97f78180-1571-11eb-8eff-148c329ef518.JPG)
 
 
