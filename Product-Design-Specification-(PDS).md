@@ -40,5 +40,5 @@ High-Level Design
 * Sensor: Photoresistor 
 * Actuator: Stepper motor and LEDs
 * Power: 3V - 5V
-* Arduino: 
+* Arduino IDE
 * Development Environment: C/C++
