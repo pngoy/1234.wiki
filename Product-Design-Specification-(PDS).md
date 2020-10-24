@@ -39,10 +39,6 @@ High-Level Design
 * Processor: ATMega328p
 * Sensor: Photoresistor 
 * Actuator: Stepper motor and LEDs
-* Mechanical Design:
-* Firmware:
-* Power:
+* Power: 3V - 5V
 * Arduino: 
-* Development Environment:
-* OK, now put in the technical details on the design. 
-* A list of bullet points is fine here: What is the sensor? Processor? Actuator? Power? Mechanical design? Firmware? Arduino or no? Development environment?
+* Development Environment: C/C++
