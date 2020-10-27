@@ -40,6 +40,7 @@
 <p>- Team Zoom Meeting Friday at  1:30PM</p>
 
 <h2>Week 6 (11/01 - 11/07)</h2>
+**- Preliminary Schematic and Picture of Breadboard Prototype Set up Due 11/05/20**
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
 
 <h2>Week 7 (11/08 - 11/14)</h2>
