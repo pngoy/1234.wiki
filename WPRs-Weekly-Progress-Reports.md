@@ -1,4 +1,4 @@
-<h1>Weekly Progress reports (WPRs)</h1>
+<h1>Weekly Progress reports (WPRs) :bird:</h1>
 
 <h2>Week 1 (09/27 - 10/03)</h2>
 <p>- Meeting the class and getting into groups</p>
