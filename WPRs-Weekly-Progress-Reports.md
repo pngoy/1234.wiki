@@ -29,7 +29,7 @@
   <li>Prachthearat: Start coding</li>
   <li>Mai: Update Wiki</li>
   <li>Naiqi: Work on Schematic on Eagle </li>
-  <li>Uzias: Finish PDS</li>
+  <li>Uzias: Finish PDS and Look into bird feeder designs</li>
 </ul>
 
 <h2>Week 5 (10/25 - 10/31)</h2>
