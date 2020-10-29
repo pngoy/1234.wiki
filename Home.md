@@ -10,7 +10,7 @@
 
 <center>
 <p>To the Right! To the Right! -> -> -> -> -> </p>
-<img src="https://github.com/pngoy/1234/blob/main/title%20page.jpg" alt="Title Page">
+<img src="https://github.com/pngoy/1234/blob/main/title%20page.jpg" alt="Title Page" width="1000">
 </center>
 
 </body>
