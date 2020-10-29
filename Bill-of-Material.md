@@ -8,6 +8,10 @@ $11.99 [XLX 100 Pcs 10 Value DIP Quartz Crystal Oscillator 4M,6M,8M,11.052M,12M,
   
 <img src="https://github.com/pngoy/1234/blob/main/clock%20kits.jpg" alt="Clock kits">
 
+$13.99[REXQualis 24Value 696pcs Electrolytic Capacitor Assortment Kit Range 0.1uF-1000uF, 10V 16V 25V 50V](https://www.amazon.com/REXQualis-Electrolytic-Capacitor-Assortment-0-1uF-1000uF/dp/B081PT78Y5/ref=sr_1_3?crid=3L59ZVPU2AEGO&dchild=1&keywords=capacitor+kit&qid=1603946771&sprefix=capacitor+%2Caps%2C233&sr=8-3)
+
+<img src="https://github.com/pngoy/1234/blob/main/cap%20kits.jpg" alt="Cap kits">
+
 # Parts Used
 
 |   |   |   |   |   |
