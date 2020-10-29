@@ -1,9 +1,6 @@
 <html>
 <body>
-<figure class="image">
-  <img src="{{https://github.com/pngoy/1234/blob/main/1900.png?raw=true" alt="Banner Tech}}" alt="{{title}}">
-  <figcaption>{{We are 1234!!!!}}</figcaption>
-</figure>
+
 <center><img src="https://github.com/pngoy/1234/blob/main/1900.png?raw=true" alt="Banner Tech"></center>
       
 <h1>Welcome to the 1234 wiki!</h1>
