@@ -26,9 +26,7 @@
 <p>- Ordering parts.</p>
 
 <h4>Summary</h4>
-<p>Write up of summary for the 3 project idea is due next week. We have decide to pick the Automatic Bird Feeder as our project. Discussed about the about the 
-
-_SHOULD_ and _MAY_ of our project.</p> 
+<p>Write up of summary for the 3 project idea is due next week. We have decide to pick the Automatic Bird Feeder as our project. Discussed about the about the _SHOULD_ and _MAY_ of our project.</p> 
 
 <h2>Week 4 (10/18 - 10/24)</h2>
 
