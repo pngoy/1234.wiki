@@ -4,11 +4,17 @@
 <p>- Meeting the class and getting into groups</p>
 <p>- We gather our group</p>
 
+<h4>Summary</h4>
+<p>Trying to schedule a meeting time that work for all team members. Everyone task is to up up with project ideas and then we will pick the top 3 project we all agree on. </p>
+
 <h2>Week 2 (10/04 - 10/10)</h2>
 <p>- 3 idea for project</p>
 <p>- Set Team meetings (Zoom)</p>
 <p>- First Team Meeting on Friday at 1:30PM</p>
-<p>- Create github accounts and collaborate ideas</p>
+<p>- Create GitHub accounts and collaborate ideas</p>
+
+<h4>Summary</h4>
+<p>After picking the 3 project ideas, we decide on the details on how we want it to work and what we needed for each of the projects.</p>
 
 <h2>Week 3 (10/11 - 10/17)</h2>
 
@@ -18,12 +24,17 @@
 <p>- Team Zoom Meeting Friday at 6:30PM</p>
 <p>- Start layout of the documentation on wiki.</p>
 <p>- Ordering parts.</p>
- 
+
+<h4>Summary</h4>
+<p>Write up of summary for the 3 project idea is due next week. We have decide to pick the Automatic Bird Feeder as our project. Discussed about the about the 
+
+_SHOULD_ and _MAY_ of our project.</p> 
 
 <h2>Week 4 (10/18 - 10/24)</h2>
 
 **- Submit 3 Project Idea _(submitted by Prachthearat)_**
 <p>- Team Zoom Meeting Friday at 6:30PM</p>
+
 <h3>Plans</h3>
 <ul>
   <li>Prachthearat: Start coding</li>
@@ -32,12 +43,45 @@
   <li>Uzias: Finish PDS and Look into bird feeder designs</li>
 </ul>
 
+<h4>Summary</h4>
+<p>
+We discuses what need to be done and split it up _(shown in our plans above)_.   
+
+**Issues:** Parts we order are arriving late, and we notice we needed more part that need to be ordered.
+</p>
+
 <h2>Week 5 (10/25 - 10/31)</h2>
 
 **- PDS Due 10/26/20 _(submitted by Uzias)_**
 
 <p>- Rough draft of Schematic</p>
 <p>- Team Zoom Meeting Friday at  1:30PM</p>
+
+<h3>Plans</h3>
+<ul>
+  <li>Prachthearat: Build circuit & start coding</li>
+  <li>Mai: Update Wiki & start coding</li>
+  <li>Naiqi: Work on Schematic on Eagle </li>
+  <li>Uzias: Build prototype of bird feeder</li>
+</ul>
+
+<h4>Summary</h4>
+<p> During our meeting we refer to the 
+_V Diagram(concept of operation)_ mention in class and notice that our birder feeder would survive in the Oregon's Rain. 
+
+**Issues:** We had original going to use cardboard for our bird feeder but it was too complicated. 
+<ul>
+<li>non-waterproof</li>
+<li>unable to tell when it is empty</li>
+<li>require lots of hand crafting</li>
+</ul>
+
+**Solution:** We have decide to use plastic bottle.
+<ul>
+<li>waterproof</li>
+<li>see through</li>
+</ul>
+</p>
 
 <h2>Week 6 (11/01 - 11/07)</h2>
 
