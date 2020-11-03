@@ -1,7 +1,8 @@
 # Programs and Tools
 
 ## Eagle CaD
-https://github.com/pngoy/1234/blob/main/425%20schematic.png
+
+<img src="https://github.com/pngoy/1234/blob/main/425%20schematic.png" alt="eagle cad" width="500">
 
 ## Arduino IDE
 ### Version 1 of products
@@ -14,4 +15,4 @@ https://github.com/pngoy/1234/blob/main/425%20schematic.png
 
 ### Version 1 of products
 
-<img src="https://github.com/pngoy/1234/blob/main/Test_circuit_V1.jpg" alt="Title Page" width="500">
+<img src="https://github.com/pngoy/1234/blob/main/Test_circuit_V1.jpg" alt="test circuit" width="500">
