@@ -87,6 +87,7 @@ _V Diagram(concept of operation)_ mention in class and notice that our birder fe
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
 
 <h2>Week 7 (11/08 - 11/14)</h2>
+**- Preliminary Layout Due 11/09/20**
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
 
 <h2>Week 8 (11/15 - 11/21)</h2>
