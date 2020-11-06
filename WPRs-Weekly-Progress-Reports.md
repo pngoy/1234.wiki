@@ -83,21 +83,100 @@ _V Diagram(concept of operation)_ mention in class and notice that our birder fe
 
 <h2>Week 6 (11/01 - 11/07)</h2>
 
+**- APH HW Due 11/05/20**
+
 **- Preliminary Schematic and Picture of Breadboard Prototype Set up Due 11/05/20**
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
 
+<h3>Plans</h3>
+<ul>
+  <li>Prachthearat: Coding</li>
+  <li>Mai: Update Wiki & coding</li>
+  <li>Naiqi: HW & Preliminary Layout</li>
+  <li>Uzias: HW & Preliminary Layout</li>
+</ul>
+
+<h4>Summary</h4>
+<p> Recapping on what we did since the last meeting. 
+
+**Issues:** 
+<ul>
+ <li>Need .sch file in the code section of GitHub</li>
+ <li>Working on getting the step motor code. First test code worked and then stop work when trying to run it again</li>
+ <li>Needed to have a better organization on class work and project </li>
+</ul>
+
+**Solution:** 
+<ul>
+<li>Naiqi and Uzias focus on the HW Due for class and project</li>
+<li>Prachthearat and Mai focus on the coding</li>
+</ul>
+</p>
+
 <h2>Week 7 (11/08 - 11/14)</h2>
+
 **- Preliminary Layout Due 11/09/20**
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
+<h4>Summary</h4>
+<p>
+
+**Issues:** 
+
+
+**Solution:** 
+
+</p>
 
 <h2>Week 8 (11/15 - 11/21)</h2>
+
 <p>- Team Zoom Meeting Friday </p>
+<h4>Summary</h4>
+<p>
+
+**Issues:** 
+
+
+**Solution:** 
+
+</p>
+
 
 <h2>Week 9 (11/22 - 11/28)</h2>
+
 <p>- Team Zoom Meeting Friday </p>
+<h4>Summary</h4>
+<p>
+
+**Issues:** 
+
+
+**Solution:** 
+
+</p>
+
 
 <h2>Week 10 (11/29 - 12/05)</h2>
+
 <p>- Team Zoom Meeting Friday </p>
+<h4>Summary</h4>
+<p>
+
+**Issues:** 
+
+
+**Solution:** 
+
+</p>
+
 
 <h2>Week 11 (12/06 - 12/12)</h2> 
 <p>- Team Zoom Meeting Friday </p>
+<h4>Summary</h4>
+<p>
+
+**Issues:** 
+
+
+**Solution:** 
+
+</p> 
