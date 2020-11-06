@@ -10,7 +10,7 @@
 ### 4. [Bill-of-Material](https://github.com/pngoy/1234/wiki/Bill-of-Material)
 
 ### 5. [WPRs (Weekly Progress Reports)](https://github.com/pngoy/1234/wiki/WPRs-Weekly-Progress-Reports)
-
+### 6. [Project Schedule](https://github.com/pngoy/1234/wiki/Schedule)
 
 
 
