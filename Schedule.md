@@ -30,7 +30,7 @@
 
 <h2>Week 6</h2>
 
-**- APH HW Due 11/05/20**
+**- Decison Making HW Due 11/05/20**
 
 **- Preliminary Schematic and Picture of Breadboard Prototype Set up Due 11/05/20**
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
@@ -38,16 +38,30 @@
 <h2>Week 7</h2>
 
 **- Preliminary Layout Due 11/09/20**
+
+**- Rough Darft Schematic & Layout Due 11/12/20**
+
+**- Project Schedule Due 11/13/20**
 <p>- Team Zoom Meeting Friday at 1:30PM</p>
 
 <h2>Week 8</h2>
+
+**Upload board to OSH Park by Wednesday 12PM - Thurday 10AM _(OPTIONAL)_**
+
+**-Detailed Design Due 11/20/20**
 <p>- Team Zoom Meeting Friday </p>
 
 <h2>Week 9</h2>
+
+**- Peer Review Due 11/21/20**
+
+**- Modeling Due 11/27/20**
 <p>- Team Zoom Meeting Friday </p>
 
 <h2>Week 10</h2>
+
+**- Test Plan Due 12/04/20**
 <p>- Team Zoom Meeting Friday </p>
 
 <h2>Week 11</h2> 
-<p>- Team Zoom Meeting Friday </p>
+** FINAL WEEK!!!!**
