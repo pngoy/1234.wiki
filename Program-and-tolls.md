@@ -11,6 +11,7 @@
 
 [test code on the step motor](https://github.com/pngoy/1234/blob/main/Code_test)
 
+[Photocell with Servo and LED](https://github.com/pngoy/1234/blob/main/photocell_LED.ino)
 ## Uno R3 Controller Board
 
 ### Version 1 of products
