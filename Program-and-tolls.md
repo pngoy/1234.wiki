@@ -17,3 +17,7 @@
 ### Version 1 of products
 
 <img src="https://github.com/pngoy/1234/blob/main/Test_circuit_V1.jpg" alt="test circuit" width="500">
+
+### Version 2 or products
+
+<img src="https://github.com/pngoy/1234/blob/main/20201112_194743.jpg" alt="test circuit with servo" width="500">
