@@ -15,12 +15,10 @@
 <p>- Ordering parts.</p>
 
 <h4>Summary</h4>
-<p>Write up of summary for the 3 project idea is due next week. We have decide to pick the Automatic Bird Feeder as our project. Discussed about the about the _SHOULD_ and _MAY_ of our project.</p> 
+
+<p>Write up of summary for the 3 project idea is due next week. We have decide to pick the Automatic Bird Feeder as our project. Discussed about the about the SHOULD and MAY of our project.</p> 
 
 <h2>Week 4 (10/18 - 10/24)</h2>
-
-**- Submit 3 Project Idea _(submitted by Prachthearat)_**
-<p>- Team Zoom Meeting Friday at 6:30PM</p>
 
 <h3>Plans</h3>
 <ul>
@@ -32,7 +30,7 @@
 
 <h4>Summary</h4>
 <p>
-We discuses what need to be done and split it up _(shown in our plans above)_.   
+We discuses what need to be done and split it up (shown in our plans above).   
 
 **Issues:** Parts we order are arriving late, and we notice we needed more part that need to be ordered.
 </p>
@@ -48,8 +46,7 @@ We discuses what need to be done and split it up _(shown in our plans above)_.
 </ul>
 
 <h4>Summary</h4>
-<p> During our meeting we refer to the 
-_V Diagram(concept of operation)_ mention in class and notice that our birder feeder would survive in the Oregon's Rain. 
+<p> During our meeting we refer to the V Diagram(concept of operation) mention in class and notice that our birder feeder would survive in the Oregon's Rain. 
 
 **Issues:** We had original going to use cardboard for our bird feeder but it was too complicated. 
 <ul>
