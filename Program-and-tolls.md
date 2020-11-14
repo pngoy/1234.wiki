@@ -7,7 +7,9 @@
 ### Version 2 schematic (draft/ Physical Wiring)
 <img src="https://github.com/pngoy/1234/blob/main/ARDUINO_V2_to_%20Atmega328p.png" alt="Uno transition to ATmega" width="500">
 <img src="https://github.com/pngoy/1234/blob/main/phyiscal%20wiring.jpg" alt="Uno transition to ATmega physical wire" width="500">
+
 ## Arduino IDE
+
 ### Version 1 of products
 
 [pseudo_code_bf](https://github.com/pngoy/1234/blob/main/pseudo_code_bf)
