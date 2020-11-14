@@ -1,3 +1,5 @@
+Project Schedule (https://github.com/pngoy/1234/blob/main/411%20Project%20Schedule.xml)
+
 
 <h2>Week 1</h2>
 <p>- Meeting the class and getting into groups</p>
