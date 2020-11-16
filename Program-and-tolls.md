@@ -7,9 +7,9 @@
 [First Schematic .sch File](https://github.com/pngoy/1234/blob/main/411_1st_schematic.sch)
 
 ### Version 2 schematic (Final)
-[Final Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
 <img src="https://github.com/pngoy/1234/blob/main/ScreenShot%20411%20Final%20Schematic.png" alt="eagle cad final" width="500">
 
+[Final Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
 
 ### Version 2 schematic (draft/ Physical Wiring)
 <img src="https://github.com/pngoy/1234/blob/main/ARDUINO_V2_to_%20Atmega328p.png" alt="Uno transition to ATmega" width="500">
@@ -24,6 +24,7 @@
 [test code on the step motor](https://github.com/pngoy/1234/blob/main/Code_test)
 
 [Photocell with Servo and LED](https://github.com/pngoy/1234/blob/main/photocell_LED.ino)
+
 ## Uno R3 Controller Board
 
 ### Version 1 of products
