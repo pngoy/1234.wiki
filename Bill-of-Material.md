@@ -12,10 +12,4 @@ $13.99[REXQualis 24Value 696pcs Electrolytic Capacitor Assortment Kit Range 0.1u
 
 <img src="https://github.com/pngoy/1234/blob/main/cap%20kits.jpg" alt="Cap kits" width="600">
 
-# Parts Used
-
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+(Bill of material with cost)[https://github.com/pngoy/1234/blob/main/Bill%20of%20material%20with%20cost%2015%20Nov%202020.xlsx]
