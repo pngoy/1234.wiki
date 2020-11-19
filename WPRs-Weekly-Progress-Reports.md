@@ -100,13 +100,17 @@ We discuses what need to be done and split it up (shown in our plans above).
 </ul>
 
 <h4>Summary</h4>
-<p>
+<p> Update teammates on how their task is coming a long. 
 
-**Issues:** Prototype bird feeder may not work.
+**Issues:** 
+<ul>
+<li>Prototype bird feeder may not work.</li>
+</ul>
 
-
-**Solution:** Trying another concept of the bird feeder incase first design doesn't work.
-
+**Solution:** 
+<ul>
+<li>Trying another concept of the bird feeder incase first design doesn't work.</li>
+</ul>
 </p>
 
 <h2>Week 8 (11/15 - 11/21)</h2>
