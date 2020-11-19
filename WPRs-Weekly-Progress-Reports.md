@@ -91,13 +91,21 @@ We discuses what need to be done and split it up (shown in our plans above).
 
 <h2>Week 7 (11/08 - 11/14)</h2>
 
+<h3>Plans</h3>
+<ul>
+  <li>Prachthearat: Coding</li>
+  <li>Mai: Coding</li>
+  <li>Naiqi: Working on Final Schematic on Eagle </li>
+  <li>Uzias: Working prototype of bird feeder</li>
+</ul>
+
 <h4>Summary</h4>
 <p>
 
-**Issues:** 
+**Issues:** Prototype bird feeder may not work.
 
 
-**Solution:** 
+**Solution:** Trying another concept of the bird feeder incase first design doesn't work.
 
 </p>
 
