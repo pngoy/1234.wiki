@@ -6,6 +6,7 @@
 ## Table of Content
 ### 1. [Project Ideas](https://github.com/pngoy/1234/wiki/Project-Ideas-Project-Proposal)
 ### 2. [Product Design Specification](https://github.com/pngoy/1234/wiki/Product-Design-Specification-(PDS))
+### 3. [Project Block/Detail Design](ECE411_Team14_Block Diagrams.pdf)
 ### 3. [Programs and tools](https://github.com/pngoy/1234/wiki/Program-and-tolls)
 ### 4. [Bill-of-Material](https://github.com/pngoy/1234/wiki/Bill-of-Material)
 
