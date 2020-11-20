@@ -9,7 +9,7 @@
 <p>Please use our Table of Content to navigate through Automatic Bird Feeder ECE 411 Projects</p>
 
 <center>
-<p>To the Right! To the Right! -> -> -> -> -> </p>
+<p>To the Right! To the Right! All the content in the box to the right-> -> -> -> -> </p>
 <img src="https://github.com/pngoy/1234/blob/main/title%20page.jpg" alt="Title Page" width="1000">
 </center>
 
