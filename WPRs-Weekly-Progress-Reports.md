@@ -115,26 +115,28 @@ We discuses what need to be done and split it up (shown in our plans above).
 
 <h2>Week 8 (11/15 - 11/21)</h2>
 
+<h3>Plans</h3>
+<ul>
+  <li>Prachthearat: Coding</li>
+  <li>Mai: Coding</li>
+  <li>Naiqi: Working Homework </li>
+  <li>Uzias: Working on finalizing the bird feeder</li>
+</ul>
+
 <h4>Summary</h4>
 <p>
-
-**Issues:** 
-
-
-**Solution:** 
+Short meeting this week, due to schedule conflicts. 
 
 </p>
 
 
 <h2>Week 9 (11/22 - 11/28)</h2>
 
+<h3>Thanksgiving Week</h3>
+
 <h4>Summary</h4>
 <p>
 
-**Issues:** 
-
-
-**Solution:** 
 
 </p>
 
