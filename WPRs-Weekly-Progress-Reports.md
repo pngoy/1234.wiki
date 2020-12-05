@@ -125,8 +125,7 @@ We discuses what need to be done and split it up (shown in our plans above).
 
 <h4>Summary</h4>
 <p>
-Short meeting this week, due to schedule conflicts. 
-
+Short meeting this week, due to schedule conflicts.
 </p>
 
 
@@ -135,28 +134,36 @@ Short meeting this week, due to schedule conflicts.
 <h3>Thanksgiving Week</h3>
 
 <h4>Summary</h4>
+We did not have a meeting because of the holiday season.
+Short meeting this week, due to schedule conflicts. 
+
 <p>
-
-
+**Issues:**
+There was a modeling homework which was do on Friday, we didn't notice that the homework was due until the day after. We made the mistake of turning it late and it was also rush. so we did have a good result from it.
 </p>
-
 
 <h2>Week 10 (11/29 - 12/05)</h2>
 
 <h4>Summary</h4>
+  <li>Prachthearat: Prototype and Putting everything together model 1</li>
+  <li>Mai: Prototype and Putting everything together model 1</li>
+  <li>Naiqi: Redo the Schematic for final </li>
+  <li>Uzias: Working on finalizing the bird feeder</li>
+Everyone will be working on the presentations slides (When They can not).
 <p>
 
-**Issues:** 
-
+**Issues:**
+We have not been able to get the prototype to work because of Power Regulations (Voltage) Issues. There was a note from D2L about 2 days ago. We are struggling to get the a voltage limiter, because they are out of stock and the online orders will take 2 days. One of us will be rushing a local electronic store to try to find it. 
 
 **Solution:** 
-
+We have to finds the parts for the voltage regulator to set the correct voltage setting worst-case, we will need to get use the modular that comes with the kits (we do not want to do this because it is not apart of our design). 
 </p>
 
 
 <h2>Week 11 (12/06 - 12/12)</h2> 
-
+Presentation is going to be on Tuesdays 08 Dec 2020. 
 <h4>Summary</h4>
+
 <p>
 
 **Issues:** 
