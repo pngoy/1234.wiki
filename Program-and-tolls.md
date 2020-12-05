@@ -12,7 +12,7 @@
 [Final First Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
 
 ### Version 3
-https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch
+<img src="https://github.com/pngoy/1234/blob/main/Screen%20Shot%202020-12-04%20at%207.17.42%20PM.png" alt="eagle cad final" width="500">
 [Final Final Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
 
 ### Version 2 schematic (draft/ Physical Wiring)
