@@ -145,20 +145,19 @@ There was a modeling homework which was do on Friday, we didn't notice that the 
 <h2>Week 10 (11/29 - 12/05)</h2>
 
 <h4>Summary</h4>
-  <li>Prachthearat: Prototype and Putting everything together model 1</li>
-  <li>Mai: Prototype and Putting everything together model 1</li>
+  <li>Prachthearat: Completing the builds and Putting everything together model 1</li>
+  <li>Mai: Completing the builds and Putting everything together model 1</li>
   <li>Naiqi: Redo the Schematic for final </li>
-  <li>Uzias: Working on finalizing the bird feeder</li>
+  <li>Uzias: Working on finalizing the bird feeder prototype and finishing the homework</li>
 Everyone will be working on the presentations slides (When They can not).
 <p>
 
 **Issues:**
 We have not been able to get the prototype to work because of Power Regulations (Voltage) Issues. There was a note from D2L about 2 days ago. We are struggling to get the a voltage limiter, because they are out of stock and the online orders will take 2 days. One of us will be rushing a local electronic store to try to find it. 
 
-**Solution:** 
+**Solution:**
 We have to finds the parts for the voltage regulator to set the correct voltage setting worst-case, we will need to get use the modular that comes with the kits (we do not want to do this because it is not apart of our design). 
 </p>
-
 
 <h2>Week 11 (12/06 - 12/12)</h2> 
 Presentation is going to be on Tuesdays 08 Dec 2020. 
