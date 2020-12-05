@@ -9,7 +9,11 @@
 ### Version 2 schematic (Final)
 <img src="https://github.com/pngoy/1234/blob/main/ScreenShot%20411%20Final%20Schematic.png" alt="eagle cad final" width="500">
 
-[Final Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
+[Final First Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
+
+### Version 3
+https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch
+[Final Final Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
 
 ### Version 2 schematic (draft/ Physical Wiring)
 <img src="https://github.com/pngoy/1234/blob/main/ARDUINO_V2_to_%20Atmega328p.png" alt="Uno transition to ATmega" width="500">
