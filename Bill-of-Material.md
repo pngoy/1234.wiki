@@ -13,6 +13,10 @@ $13.99[REXQualis 24Value 696pcs Electrolytic Capacitor Assortment Kit Range 0.1u
 <img src="https://github.com/pngoy/1234/blob/main/cap%20kits.jpg" alt="Cap kits" width="200">
 
 
+$1.00 [LM317T 1.2~37v Adjustable](https://www.surplusgizmos.com/STMicroelectronics-LM317T-1237v-Adjustable-Voltage-Regulator_p_3031.html)
+
+<img src="https://github.com/pngoy/1234/blob/main/LM317T.JPG" alt="LM317T" width="200">
+
 # Link to Excel file 
 
 
