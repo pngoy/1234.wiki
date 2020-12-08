@@ -12,6 +12,7 @@
 
 ### 6. [WPRs (Weekly Progress Reports)](https://github.com/pngoy/1234/wiki/WPRs-Weekly-Progress-Reports)
 ### 7. [Project Schedule](https://github.com/pngoy/1234/wiki/Schedule)
+### 8. [Test Plan](https://github.com/pngoy/1234/wiki/Test-Plan)
 
 
 
