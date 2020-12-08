@@ -134,10 +134,10 @@ Short meeting this week, due to schedule conflicts.
 <h3>Thanksgiving Week</h3>
 
 <h4>Summary</h4>
+<p>
 We did not have a meeting because of the holiday season.
 Short meeting this week, due to schedule conflicts. 
 
-<p>
 **Issues:**
 There was a modeling homework which was do on Friday, we didn't notice that the homework was due until the day after. We made the mistake of turning it late and it was also rush. so we did have a good result from it.
 </p>
