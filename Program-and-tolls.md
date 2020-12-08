@@ -16,6 +16,11 @@
 
 [Final Final Schematic .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20Schematic.sch)
 
+### Version 3.1
+<img src="https://github.com/pngoy/1234/blob/main/last%20final%20schem%203.0.JPG" alt="eagle cad final" width="500">
+
+[Final Final Schematic 30 .sch File](https://github.com/pngoy/1234/blob/main/411%20Final%20version%203.sch)
+
 ### Version 2 schematic (draft/ Physical Wiring)
 <img src="https://github.com/pngoy/1234/blob/main/ARDUINO_V2_to_%20Atmega328p.png" alt="Uno transition to ATmega" width="500">
 <img src="https://github.com/pngoy/1234/blob/main/phyiscal%20wiring.jpg" alt="Uno transition to ATmega physical wire" width="500">
@@ -39,3 +44,7 @@
 ### Version 2 or products
 
 <img src="https://github.com/pngoy/1234/blob/main/20201112_194743.jpg" alt="test circuit with servo" width="500">
+
+### Version 3 or products
+
+<img src="https://github.com/pngoy/1234/blob/main/final%20prototype.JPG" alt="test circuit with servo" width="500">
